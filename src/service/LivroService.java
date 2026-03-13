@@ -44,9 +44,9 @@ public class LivroService {
         boolean removido = repository.removerLivro(id);
 
         if(removido == true){
-            System.out.println("livro removido com sucesso!");
+            System.out.println("Livro removido com sucesso!");
         } else {
-            System.out.println("livro não encontrado");
+            System.out.println("Livro não encontrado");
         }
 
         }
